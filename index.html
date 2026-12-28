@@ -293,6 +293,10 @@ body:before{display:none}
 .env.flipped .bar-img{transform:translateY(56%) rotate(1.8deg)}
 .env.ticket-out .bar-ticket{transform:translateY(-52%) rotate(-1.5deg) scale(1.04);filter:drop-shadow(0 0 24px rgba(255,207,103,.85)) drop-shadow(0 18px 22px rgba(0,0,0,.55))}
 .stage{padding-top:110px}
+
+/* ---- Bilhete escondido até sair da barra ---- */
+.bar-ticket{opacity:0;transition:transform 1.25s cubic-bezier(.2,.85,.3,1.08),filter 1.25s,opacity .35s}
+.env.ticket-out .bar-ticket{opacity:1}
 </style>
 </head>
 <body class="locked">
