@@ -315,6 +315,10 @@ body:before{display:none}
 #intro.opening .renewal-img{transform:translateY(-72px);opacity:0}
 .bar-ticket{z-index:3}
 .env.flipped .bar-img{transform:translateY(64%) rotate(1.8deg)}
+
+/* ---- Em repouso a barra fica na frente; ao sair, o bilhete passa pra frente ---- */
+.bar-img{z-index:4}
+.env.ticket-out .bar-img{z-index:1}
 </style>
 </head>
 <body class="locked">
