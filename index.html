@@ -265,6 +265,12 @@ body:before{display:none}
 .flap-back{visibility:hidden;transition:visibility 0s .48s}
 .env.open .flap-front{visibility:hidden}
 .env.open .flap-back{visibility:visible}
+
+/* ---- Correção reforçada: um lado por vez, sem vazamento ---- */
+.face-back{display:none}
+.env.show-back .face-back{display:block;visibility:visible}
+.env.show-back .face-front{display:none}
+.postmark{mix-blend-mode:normal}
 </style>
 </head>
 <body class="locked">
@@ -420,7 +426,7 @@ function openEnvelope(){
   const env=$("env"); if(env.classList.contains("flipped")) return;
   const fast=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const t=fast?[60,140,320]:[1050,1900,3450];
-  env.classList.add("flipped"); $("stage").classList.add("opened"); sparkle(10);
+  env.classList.add("flipped"); $("stage").classList.add("opened"); sparkle(10); setTimeout(()=>env.classList.add("show-back"),fast?30:520);
   setTimeout(()=>{env.classList.add("open");sparkle(12)},t[0]);
   setTimeout(()=>{env.classList.add("ticket-out");$("stage").classList.add("ticket-out");sparkle(22)},t[1]);
   setTimeout(()=>{$("intro").classList.add("gone");document.body.classList.remove("locked");sparkle(14);window.scrollTo(0,0)},t[2]);
