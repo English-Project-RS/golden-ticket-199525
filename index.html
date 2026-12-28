@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2e1a0c">
+<title>The Golden Ticket — Renewal 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Anton&family=Cinzel:wght@700;900&family=Ultra&family=Vast+Shadow&family=Oswald:wght@500;600&family=Zilla+Slab:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Josefin+Sans&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Oleo+Script:wght@700&family=Rye&display=swap" rel="stylesheet">
+<style>
+:root{--choco:#211006;--deep:#100802;--gold:#f5ca68;--gold2:#b87922;--cream:#fff0c9;--ink:#3b1d08;--purple:#48213f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 15%,#613315 0,#2b1609 42%,#100802 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body.locked{overflow:hidden;height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;background-image:radial-gradient(2px 2px at 20% 30%,#ffe8a3 50%,transparent 60%),radial-gradient(1px 1px at 70% 60%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 80% 20%,#f6bd50 50%,transparent 60%),radial-gradient(1px 1px at 40% 80%,#fff0c9 50%,transparent 60%);background-size:180px 180px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.2;transform:translateY(0)}to{opacity:.65;transform:translateY(-8px)}}
+.wrap{width:min(940px,92%);margin:auto;position:relative}.top{text-align:center;padding:38px 12px 14px;letter-spacing:.18em;color:var(--gold);font-size:.75rem}.top .star{font-size:1.6rem;display:block;margin-bottom:8px}
+.hero{text-align:center;padding:30px 0 54px}.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:#e8bc64;font-size:.76rem}.hero h1{font-size:clamp(2.3rem,7vw,5.1rem);line-height:.95;margin:16px 0 10px;color:#ffe2a0;text-shadow:0 3px 22px #e99a2b88}.sub{font-family:Arial,sans-serif;letter-spacing:.28em;color:#e8bd70;font-size:.9rem}
+.ticket-stage{margin:35px auto 26px;max-width:700px;perspective:1000px}.ticket{position:relative;border:2px solid #ffe09a;border-radius:14px;padding:28px 18px;background:linear-gradient(135deg,#a85d12,#f8d77e 26%,#c1842b 48%,#ffe6a0 70%,#a65c13);color:#381805;box-shadow:0 0 18px #ffcf67,0 0 65px #e79b2d66,inset 0 0 0 6px #9c5b1b;transform:rotate(-1deg);animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:rotate(-1deg) translateY(0)}50%{transform:rotate(1deg) translateY(-9px)}}
+.ticket:before,.ticket:after{content:"✦";position:absolute;color:#fff4c9;font-size:2rem;text-shadow:0 0 15px white}.ticket:before{top:8px;left:14px}.ticket:after{bottom:8px;right:14px}
+.ticket small{display:block;letter-spacing:.2em;font-family:Arial,sans-serif;font-weight:bold}.ticket h2{font-size:clamp(2.3rem,8vw,4.6rem);margin:12px 0 4px;line-height:1;text-shadow:1px 2px #fff2}.ticket p{margin:8px 0 0;letter-spacing:.12em;font-family:Arial,sans-serif;font-weight:bold}
+.intro{text-align:center;max-width:700px;margin:0 auto 42px}.intro h2{font-size:clamp(1.7rem,5vw,2.5rem);color:#ffe3a8;margin-bottom:12px}.intro p{font:1rem/1.7 Arial,sans-serif;color:#f8e5c7;margin:8px auto;max-width:620px}.goldline{color:var(--gold);font-size:1.15rem}
+.cta{border:1px solid #ffdc8a;background:linear-gradient(#f9d37b,#c9872d);color:#321605;padding:14px 23px;border-radius:999px;font-weight:bold;letter-spacing:.07em;text-decoration:none;display:inline-block;cursor:pointer;box-shadow:0 4px 0 #7c4515,0 0 24px #f2bd5a55;transition:.2s;font-family:Arial,sans-serif}.cta:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.cta.alt{background:transparent;color:#4b260d;border:1.5px solid #9c6428;box-shadow:none}
+.cta.locked{opacity:.55;filter:grayscale(.4)}
+.section{margin:45px auto;padding:28px 22px;background:linear-gradient(135deg,#f8e8c2,#e5bf79);color:var(--ink);border-radius:14px;box-shadow:0 15px 50px #0008;position:relative}.section:before{content:"";position:absolute;inset:8px;border:1px dashed #9c6428;border-radius:9px;pointer-events:none}.section h2{text-align:center;font-size:clamp(1.6rem,5vw,2.5rem);margin:4px 0 8px}.section .lead{text-align:center;font: .78rem Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;margin:0 0 25px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;position:relative}.step{text-align:center;padding:14px 8px;display:flex;flex-direction:column;align-items:center}.num{width:34px;height:34px;border-radius:50%;background:#4b260d;color:#ffe4a1;display:grid;place-items:center;font:bold 1rem Arial;margin-bottom:12px}.step.done .num{background:#2f7a3d}.symbol{font-size:2.7rem;min-height:58px;filter:drop-shadow(0 4px 3px #8a5a20)}.step h3{font-size:1.12rem;margin:9px 0}.step p{font: .86rem/1.45 Arial,sans-serif;min-height:54px;margin:0 0 14px}.step .cta{font-size:.72rem;padding:11px 12px;width:100%;max-width:190px}
+footer{text-align:center;padding:20px 10px 55px;color:#eecb83;font-style:italic;font-size:1.35rem}
+.modal{position:fixed;inset:0;background:#100802ee;display:none;place-items:center;padding:20px;z-index:10;overflow-y:auto}.modal.show{display:grid}.dialog{max-width:480px;width:100%;background:#f6e4bd;color:#3b1d08;padding:30px;border-radius:16px;text-align:center;box-shadow:0 0 60px #ffca68aa;position:relative}.dialog h2{margin-top:0}.dialog p{font:1rem/1.6 Arial,sans-serif}.close{position:absolute;right:14px;top:10px;border:0;background:none;font-size:1.6rem;cursor:pointer;color:#51270c}
+.spark{position:fixed;pointer-events:none;z-index:50;color:#ffe39a;animation:rise 1.2s ease-out forwards}@keyframes rise{from{opacity:1;transform:translateY(0) scale(.5)}to{opacity:0;transform:translateY(-100px) scale(1.5)}}
+
+/* ---- Plano do aluno (modal) ---- */
+.plan{margin:6px 0 14px;text-align:left}
+.plan .row{display:flex;justify-content:space-between;gap:10px;padding:11px 4px;border-bottom:1px dashed #ad7b3c;font:.95rem Arial,sans-serif}
+.plan .row:last-child{border:0}.plan .row b{font-family:Georgia,serif;font-size:1.05rem;color:#4b260d;text-align:right}
+.dialog .cta{display:block;width:100%;margin-top:12px;text-align:center}
+.dialog textarea{width:100%;min-height:96px;margin-top:14px;border:1.5px solid #9c6428;border-radius:10px;background:#fff8e4;padding:12px;font:.95rem Arial,sans-serif;color:var(--ink)}
+.hidden{display:none!important}
+
+/* ---- Carta de abertura: envelope realista ---- */
+#intro{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px 14px;overflow:hidden;
+ background:
+  radial-gradient(ellipse 90% 62% at 50% 38%,rgba(255,196,96,.28),rgba(255,196,96,0) 55%),
+  radial-gradient(ellipse 120% 90% at 50% 110%,#000000cc,transparent 60%),
+  repeating-linear-gradient(93deg,rgba(0,0,0,.16) 0 2px,transparent 2px 118px),
+  repeating-linear-gradient(0deg,rgba(255,214,150,.035) 0 1px,transparent 1px 7px),
+  linear-gradient(168deg,#4a2a12 0%,#2e1809 46%,#170b04 100%);
+ transition:opacity .9s ease,visibility .9s}
+#intro:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:overlay;background-image:var(--wood)}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+#intro .eyebrow{margin:0 0 4px;position:relative;z-index:2}
+#intro h1{font-size:clamp(1.9rem,8vw,2.9rem);line-height:1;margin:0;color:#ffe2a0;text-shadow:0 3px 22px #e99a2b88;text-align:center;font-weight:normal;position:relative;z-index:2}
+.stage{position:relative;width:100%;max-width:680px;display:flex;flex-direction:column;align-items:center;perspective:1500px;padding-top:34px}
+.env-float{width:min(560px,94vw);animation:fl 4.5s ease-in-out infinite;position:relative}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(-1.6deg)}50%{transform:translateY(-8px) rotate(-1.1deg)}}
+.stage.opened .env-float{animation:none;transform:rotate(-1.2deg)}
+.env{position:relative;width:100%;aspect-ratio:8/5;cursor:pointer;outline:none}
+.env:focus-visible{filter:drop-shadow(0 0 0 #000) drop-shadow(0 0 18px #ffcf67)}
+.env-shadow{position:absolute;left:4%;right:4%;bottom:-26px;height:44px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,0,0,.72),rgba(0,0,0,0) 68%);filter:blur(6px);transition:all 1s ease}
+.stage.ticket-out .env-shadow{left:10%;right:10%;opacity:.75}
+.env-inner{position:absolute;inset:0;transform-style:preserve-3d;transition:transform 1.05s cubic-bezier(.45,.05,.25,1)}
+.env.flipped .env-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:9px;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+ background:
+  linear-gradient(115deg,rgba(255,255,255,.55),rgba(255,255,255,0) 34%,rgba(120,72,20,.10) 72%,rgba(90,50,10,.20)),
+  linear-gradient(180deg,#f8eed6 0%,#f1dfba 52%,#e6cb9c 100%);
+ box-shadow:inset 0 0 0 1px rgba(122,82,28,.35),inset 0 1px 0 rgba(255,255,255,.8),inset 0 -14px 26px rgba(122,72,18,.18),0 22px 38px rgba(0,0,0,.55)}
+.face:before{content:"";position:absolute;inset:0;border-radius:9px;pointer-events:none;opacity:.55;mix-blend-mode:multiply;background-image:var(--paper)}
+.face:after{content:"";position:absolute;inset:11px;border:1px solid rgba(166,110,34,.55);outline:1px solid rgba(166,110,34,.28);outline-offset:3px;border-radius:5px;pointer-events:none}
+.face-back{transform:rotateY(180deg)}
+/* frente do envelope */
+.return{position:absolute;top:7.5%;left:7%;color:#5a3a16;z-index:3}
+.return b{display:block;font:400 clamp(1.15rem,4.6vw,1.55rem)/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.14em}
+.return b i{color:#a31621;font-style:normal}
+.return span{display:block;margin-top:3px;font:700 clamp(.42rem,1.7vw,.55rem) 'Josefin Sans',Arial,sans-serif;letter-spacing:.34em;color:#8a6428}
+.stamp{position:absolute;top:6.5%;right:6.5%;width:15.5%;aspect-ratio:.82;transform:rotate(2.5deg);z-index:3;
+ background:linear-gradient(140deg,#8a4d10,#d99a35 45%,#f6d47c 72%,#a86414);box-shadow:0 3px 7px rgba(60,30,0,.4);
+ -webkit-mask:radial-gradient(circle 3.2px at 3.2px 3.2px,transparent 3px,#000 3.4px) -3.2px -3.2px/9px 9px;
+ mask:radial-gradient(circle 3.2px at 3.2px 3.2px,transparent 3px,#000 3.4px) -3.2px -3.2px/9px 9px}
+.stamp-in{position:absolute;inset:7%;border:1px solid rgba(255,240,200,.85);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff3cf;text-align:center;text-shadow:0 1px 2px rgba(60,30,0,.6)}
+.stamp-in small{font:700 clamp(.34rem,1.4vw,.48rem) 'Josefin Sans',Arial,sans-serif;letter-spacing:.22em}
+.stamp-in b{font:700 clamp(.72rem,3vw,1.05rem)/1.05 'Oleo Script',cursive;font-weight:700}
+.stamp-in span{font-size:clamp(.6rem,2.4vw,.85rem);line-height:1}
+.postmark{position:absolute;top:3.5%;right:13%;width:27%;aspect-ratio:1;z-index:4;transform:rotate(-13deg);opacity:.62;mix-blend-mode:multiply;pointer-events:none}
+.address{position:absolute;left:0;right:0;top:37%;text-align:center;z-index:3;color:#3d2c4e}
+.address .for{font:400 clamp(1rem,4vw,1.35rem) 'Great Vibes',cursive;color:#6b4a7a}
+.address .who{font:400 clamp(2.6rem,11.5vw,4.3rem)/1.08 'Great Vibes',cursive;color:#33244a;text-shadow:0 1px 0 rgba(255,255,255,.5)}
+.address .flourish{display:block;margin:0 auto;width:min(240px,46%)}
+.address .note{margin-top:9px;font:700 clamp(.46rem,1.9vw,.62rem) 'Josefin Sans',Arial,sans-serif;letter-spacing:.36em;color:#8a6428;text-transform:uppercase}
+.care{position:absolute;left:7%;bottom:7%;z-index:3;font:400 clamp(.85rem,3.4vw,1.1rem) 'Great Vibes',cursive;color:#7a5a2e;transform:rotate(-2deg)}
+/* verso: aba, bolso e ticket */
+.lining{position:absolute;left:1.5%;right:1.5%;top:1.5%;height:54%;border-radius:7px 7px 0 0;z-index:1;
+ background:radial-gradient(circle at 20% 30%,rgba(255,210,110,.25),transparent 42%),linear-gradient(180deg,#571f43,#3c142f 70%,#2a0e22);
+ box-shadow:inset 0 10px 22px rgba(0,0,0,.55)}
+.lining:before{content:"";position:absolute;inset:0;opacity:.5;background-image:radial-gradient(1.6px 1.6px at 14px 18px,#ffd98a 50%,transparent 60%),radial-gradient(1.2px 1.2px at 44px 40px,#fff0c9 50%,transparent 60%);background-size:64px 54px}
+.mini{position:absolute;left:7%;right:7%;bottom:5%;z-index:2;transition:transform 1.25s cubic-bezier(.2,.85,.3,1.08),filter 1.25s;filter:drop-shadow(0 2px 5px rgba(60,30,0,.45))}
+.mini-in{position:relative;padding:clamp(12px,3.4vw,20px) 14px clamp(10px,2.6vw,15px);text-align:center;color:#140d02;overflow:hidden;
+ background-image:var(--grain),linear-gradient(100deg,#c98f1c 0%,#f3cf5e 22%,#e0a82e 45%,#fdeba0 78%,#fff3b8 100%);
+ -webkit-mask:radial-gradient(circle at 0 10px,transparent 5px,#000 5.6px) left top/52% 20px repeat-y,radial-gradient(circle at 100% 10px,transparent 5px,#000 5.6px) right top/52% 20px repeat-y;
+ mask:radial-gradient(circle at 0 10px,transparent 5px,#000 5.6px) left top/52% 20px repeat-y,radial-gradient(circle at 100% 10px,transparent 5px,#000 5.6px) right top/52% 20px repeat-y}
+.mini-in:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.65) 50%,transparent 62%);animation:sweep 4.2s ease-in-out infinite}
+.m-name{font:normal clamp(.85rem,3.6vw,1.15rem) 'Rye','Alfa Slab One',Georgia,serif;text-transform:uppercase;letter-spacing:.05em}
+.m-title{font:700 clamp(1.9rem,8.5vw,2.9rem)/1.05 'Oleo Script',cursive;margin:2px 0 7px;text-shadow:2px 2px 0 #fff5c4aa,1px 1px 0 #140d02}
+.m-foot{font:700 clamp(.44rem,1.9vw,.58rem) 'Josefin Sans',Arial,sans-serif;letter-spacing:.32em;border-top:1.5px solid #140d02;padding-top:6px}
+.env.ticket-out .mini{transform:translateY(-64%) scale(1.05);filter:drop-shadow(0 0 22px rgba(255,207,103,.95)) drop-shadow(0 16px 20px rgba(0,0,0,.5))}
+.pocket{position:absolute;inset:0;z-index:3;border-radius:9px;overflow:hidden;pointer-events:none}
+.pocket i{position:absolute;inset:0;display:block}
+.pocket .pl{clip-path:polygon(0 6%,52% 56%,0 100%);background:var(--paper),linear-gradient(100deg,rgba(255,255,255,.5),transparent 42%),linear-gradient(112deg,#f4e4c0,#e2c491 72%,#cfa96e);filter:drop-shadow(3px 0 4px rgba(90,50,10,.35))}
+.pocket .pr{clip-path:polygon(100% 6%,48% 56%,100% 100%);background:var(--paper),linear-gradient(260deg,rgba(255,255,255,.4),transparent 42%),linear-gradient(248deg,#e8d0a2,#d9b87c 70%,#c39a58);filter:drop-shadow(-3px 0 4px rgba(90,50,10,.35))}
+.pocket .pb{clip-path:polygon(0 100%,50% 54%,100% 100%);background:var(--paper),linear-gradient(180deg,rgba(255,255,255,.45),transparent 38%,rgba(90,50,10,.16)),linear-gradient(180deg,#eed9ae,#dec08a 58%,#c8a15f);filter:drop-shadow(0 -4px 6px rgba(90,50,10,.4))}
+.back-note{position:absolute;left:0;right:0;bottom:6.5%;z-index:4;text-align:center;font:700 clamp(.46rem,1.9vw,.62rem) 'Josefin Sans',Arial,sans-serif;letter-spacing:.4em;color:#8a6428}
+.flap{position:absolute;left:0;right:0;top:0;height:55%;z-index:5;transform-origin:50% 0;transform-style:preserve-3d;transition:transform .95s cubic-bezier(.5,.05,.3,1),z-index 0s .48s;filter:drop-shadow(0 7px 7px rgba(80,45,8,.45))}
+.flap-side{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 100%);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flap-front{background:var(--paper),linear-gradient(112deg,rgba(255,255,255,.65),transparent 36%,rgba(120,72,20,.14) 78%),linear-gradient(180deg,#f9efD8,#ecd7ab 62%,#dec08a)}
+.flap-front:before{content:"";position:absolute;inset:0;clip-path:polygon(2.2% 3%,97.8% 3%,50% 94%);border:0;background:linear-gradient(180deg,transparent 88%,rgba(166,110,34,.5));opacity:.7}
+.flap-back{transform:rotateX(180deg);background:radial-gradient(circle at 50% 18%,rgba(255,210,110,.3),transparent 46%),linear-gradient(0deg,#571f43,#3c142f 72%,#2a0e22)}
+.flap-back:before{content:"";position:absolute;inset:0;opacity:.55;background-image:radial-gradient(1.6px 1.6px at 14px 18px,#ffd98a 50%,transparent 60%),radial-gradient(1.2px 1.2px at 44px 40px,#fff0c9 50%,transparent 60%);background-size:64px 54px}
+.env.open .flap{transform:rotateX(178deg);z-index:1;filter:drop-shadow(0 -4px 6px rgba(0,0,0,.35))}
+.seal{position:absolute;left:50%;top:55%;width:clamp(66px,17vw,92px);aspect-ratio:1;transform:translate(-50%,-50%);z-index:6;filter:drop-shadow(0 4px 4px rgba(40,10,0,.45)) drop-shadow(0 12px 14px rgba(0,0,0,.4));transition:opacity .45s ease,transform .45s ease}
+.seal svg{width:100%;height:100%;display:block}
+.env.open .seal{opacity:0;transform:translate(-50%,-62%) scale(1.35) rotate(9deg)}
+.hint{margin-top:44px;text-align:center;font:700 .78rem 'Josefin Sans',Arial,sans-serif;letter-spacing:.3em;color:var(--gold);animation:pl 1.7s infinite;position:relative;z-index:2}
+@keyframes pl{50%{opacity:.35}}
+.stage.opened .hint{visibility:hidden}
+:root{
+ --paper:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .4  0 0 0 0 .18  0 0 0 .16 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+ --wood:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='420'><filter id='w'><feTurbulence type='fractalNoise' baseFrequency='.012 .16' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .1  0 0 0 0 .05  0 0 0 0 .01  0 0 0 .8 -.25'/></filter><rect width='100%25' height='100%25' filter='url(%23w)'/></svg>")}
+@media (prefers-reduced-motion:reduce){.env-float,.hint,.mini-in:after{animation:none}.env-inner,.flap,.mini{transition-duration:.05s}}
+
+
+/* ---- Ticket dourado (frente e verso) ---- */
+.gtwrap{margin:28px auto 22px;max-width:700px;filter:drop-shadow(0 0 14px #ffcf6788) drop-shadow(0 10px 18px #0009);animation:float 4s ease-in-out infinite}
+.gtwrap.still{animation:none}
+.gt,.gtb{position:relative;color:#140d02;background:linear-gradient(100deg,#c98f1c 0%,#f3cf5e 22%,#e0a82e 45%,#fdeba0 78%,#fff3b8 100%);
+ -webkit-mask:radial-gradient(circle at 0 12px,transparent 6px,#000 6.5px) left top/52% 24px repeat-y,radial-gradient(circle at 100% 12px,transparent 6px,#000 6.5px) right top/52% 24px repeat-y;
+ mask:radial-gradient(circle at 0 12px,transparent 6px,#000 6.5px) left top/52% 24px repeat-y,radial-gradient(circle at 100% 12px,transparent 6px,#000 6.5px) right top/52% 24px repeat-y}
+.gt{padding:24px 20px 16px;text-align:center}
+.gt-name{display:flex;align-items:center;gap:10px;font-family:'Rye','Alfa Slab One',Georgia,serif;font-size:clamp(1.6rem,8vw,2.6rem);line-height:1}
+.gt-name b{font-weight:normal;letter-spacing:.04em}
+.gt-name .orn{flex:1;height:8px;border-top:2px solid #140d02;border-bottom:1px solid #140d02}
+.gt-title{font-family:'Oleo Script',cursive;font-weight:700;font-size:clamp(2.7rem,15vw,4.9rem);line-height:1.05;margin:8px 0 12px;text-shadow:3px 3px 0 #fff5c4aa,1px 1px 0 #140d02}
+.gt-rule{border-top:1.5px solid #140d02;margin:6px 0}
+.gt-info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;text-align:left;padding:8px 0 12px}
+.gt-info div:nth-child(2){text-align:center}.gt-info div:nth-child(3){text-align:right}
+.gt-info small{display:block;font:700 .62rem 'Josefin Sans',Arial,sans-serif;letter-spacing:.08em;margin-bottom:6px}
+.gt-info span{font-family:'Alfa Slab One',Georgia,serif;font-size:clamp(.78rem,3.5vw,1.05rem);line-height:1.25}
+.gt-foot{font:700 clamp(.55rem,2.6vw,.8rem) 'Josefin Sans',Arial,sans-serif;letter-spacing:.3em;text-align:center;padding:8px 0 2px}
+.gtb{padding:26px 24px 26px;text-align:center}
+.gtb .gt-rule{margin:0 0 16px;border-top:3px double #140d02}
+.gtb h2{font:normal clamp(1.1rem,5.2vw,1.7rem)/1.2 'Alfa Slab One',Georgia,serif;text-transform:uppercase;margin:0 0 14px}
+.gtb p{font:500 clamp(.74rem,3.2vw,.92rem)/1.6 'Josefin Sans',Arial,sans-serif;text-transform:uppercase;margin:8px 0}
+.gtb .sig{font:700 2rem 'Oleo Script',cursive;margin-top:10px}
+.gtb .gt-rule.end{margin:18px 0 0}
+
+:root{--grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .3  0 0 0 0 .08  0 0 0 .55 -.08'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+@keyframes sweep{0%,55%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+.gt,.gtb,.mini-in{background-image:var(--grain),linear-gradient(100deg,#c98f1c 0%,#f3cf5e 22%,#e0a82e 45%,#fdeba0 78%,#fff3b8 100%)}
+.gt,.mini-in{overflow:hidden}
+.gt:after,.mini-in:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.6) 50%,transparent 62%);animation:sweep 4.2s ease-in-out infinite}
+.mini-in{position:relative}
+@media(max-width:700px){.steps{grid-template-columns:1fr}.step p{min-height:0}.step{border-bottom:1px dashed #ad7b3c}.step:last-child{border:0}.section{padding:24px 14px}.hero{padding-top:18px}.ticket{padding:24px 12px}.top{padding-top:25px}}
+
+/* ---- Fontes do site da Elevé (depois que a carta abre) ---- */
+:root{--serif:"Playfair Display",Georgia,serif;--sans:"Manrope",system-ui,-apple-system,sans-serif}
+body{font-family:var(--sans)}
+.top,.eyebrow,.sub,.goldline{font-family:var(--sans);font-weight:800}
+.hero h1,.intro h2,.section h2,.step h3,.dialog h2{font-family:var(--serif);font-weight:600}
+.intro p,.step p,.dialog p,.section .lead{font-family:var(--sans)}
+.section .lead{font-weight:800}
+.cta{font-family:var(--sans);font-weight:800}
+.plan .row{font-family:var(--sans)}
+.plan .row b{font-family:var(--serif);font-weight:600}
+.dialog textarea{font-family:var(--sans)}
+footer{font-family:var(--serif)}
+/* cartinha pro aluno (verso do ticket): sem caixa alta, leitura de carta */
+.gtb h2{font-family:var(--serif);font-weight:600;text-transform:none;letter-spacing:0}
+.gtb p{font-family:var(--sans);font-weight:500;font-size:clamp(.95rem,3.6vw,1.05rem);line-height:1.75;text-transform:none;text-align:left;margin:0 0 16px}
+.gtb .sig{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.5rem;text-align:left}
+
+/* ---- Pesos uniformes nos destaques (sem negrito pesado/desigual) ---- */
+html{font-synthesis:none;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.top,.eyebrow,.sub{font-family:var(--sans);font-weight:600;letter-spacing:.32em}
+.top{font-size:.72rem}
+.eyebrow{font-size:.72rem}
+.section .lead{font-weight:600;letter-spacing:.28em}
+.cta{font-weight:700;letter-spacing:.06em}
+.goldline{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.2rem;letter-spacing:.01em}
+.intro p.goldline{font-size:1.2rem}
+
+/* ---- Uma fonte só nos destaques: Playfair itálica ---- */
+.top,.hero .eyebrow,.goldline{font-family:var(--serif);font-style:italic;font-weight:500;text-transform:none;letter-spacing:.02em}
+.top{font-size:1.08rem}
+.hero .eyebrow{font-size:1.08rem;color:#e8bc64}
+
+/* ---- Verso do ticket: retângulo, mesmo formato da frente ---- */
+.gtwrap.still{max-width:760px}
+.gtb{padding:22px 32px 20px}
+.gtb .gt-rule{margin:0 0 12px}
+.gtb h2{font-size:clamp(1.15rem,4.6vw,1.45rem);margin:0 0 12px}
+.gtb-text{columns:2;column-gap:36px;column-rule:1px dashed rgba(20,16,5,.35);text-align:left}
+.gtb-text p{font-size:clamp(.8rem,2.7vw,.93rem);line-height:1.58;margin:0 0 10px;break-inside:avoid}
+.gtb .sig{font-size:1.35rem;text-align:right;margin-top:2px}
+.gtb .gt-rule.end{margin:10px 0 0}
+@media(max-width:560px){.gtb{padding:18px 20px 16px}.gtb-text{column-gap:20px}}
+
+/* ---- Verso em uma coluna só, letra menor e mais fina ---- */
+.gtb-text{columns:1;column-rule:none}
+.gtb-text p{font-weight:400;font-size:clamp(.72rem,2.4vw,.86rem);line-height:1.5;margin:0 0 8px}
+.gtb{padding:20px 34px 18px}
+.gtb h2{font-size:clamp(1.05rem,4.2vw,1.3rem);margin:0 0 10px}
+.gtb .sig{font-size:1.2rem}
+@media(max-width:560px){.gtb{padding:16px 20px 14px}}
+
+/* ---- Fonte do ticket igual à referência ---- */
+.gt-title,.m-title{font-family:Anton,Arial,sans-serif;text-transform:uppercase;color:#100c04;text-shadow:none;letter-spacing:.01em}
+.gt-title{font-size:clamp(2.7rem,12.5vw,5.2rem);line-height:1.02;margin:6px 0 10px}
+.m-title{font-size:clamp(1.7rem,8vw,2.6rem);line-height:1.02;margin:4px 0 7px}
+.gt-name b,.m-name{font-family:Oswald,Arial,sans-serif;font-weight:600;letter-spacing:.22em}
+.gt-info small,.gt-foot,.m-foot{font-family:Oswald,Arial,sans-serif;font-weight:600;letter-spacing:.18em}
+.gt-info span{font-family:"Zilla Slab",Georgia,serif;font-weight:700;text-transform:uppercase}
+.gt-rule{border-top:2px solid #141005}
+
+/* ---- Só o título muda; o resto volta ao que era ---- */
+.gt-name b,.m-name{font-family:'Rye','Alfa Slab One',Georgia,serif;font-weight:normal;letter-spacing:.04em}
+.gt-info small{font-family:'Josefin Sans',Arial,sans-serif;font-weight:700;letter-spacing:.08em}
+.gt-info span{font-family:'Alfa Slab One',Georgia,serif;font-weight:normal;text-transform:none}
+.gt-foot{font-family:'Josefin Sans',Arial,sans-serif;font-weight:700;letter-spacing:.3em}
+.m-foot{font-family:'Josefin Sans',Arial,sans-serif;font-weight:700;letter-spacing:.32em}
+.gt-rule{border-top:1.5px solid #140d02}
+/* GOLDEN TICKET numa linha só, lado a lado */
+.gt-title{white-space:nowrap;font-size:clamp(1.85rem,9vw,4.6rem);letter-spacing:-.01em}
+.m-title{white-space:nowrap;font-size:clamp(1.3rem,6.6vw,2.15rem);letter-spacing:-.01em}
+
+/* ---- Fundo marrom sólido, sem textura ---- */
+body{background:#2e1a0c}
+body:before{display:none}
+#intro{background:#2e1a0c}
+#intro:before{display:none}
+
+/* ---- Fontes do bilhete (identificadas no tópico do dafont) ---- */
+/* GOLDEN TICKET: Coliseum -> Cinzel 900, a romana comprimida mais próxima no Google Fonts */
+.gt-title,.m-title{font-family:Cinzel,Georgia,serif;font-weight:900;text-transform:uppercase;color:#100c04;text-shadow:none;white-space:nowrap}
+.gt-title{font-size:clamp(1.55rem,7.6vw,3.8rem);letter-spacing:.015em;line-height:1.05;margin:8px 0 12px}
+.m-title{font-size:clamp(1.15rem,5.8vw,1.95rem);letter-spacing:.015em;line-height:1.05}
+/* DATE / TIME / PLACE e rodapé: Rosewood -> Vast Shadow (rótulos) + Ultra (valores) */
+.gt-info small{font-family:"Vast Shadow",Georgia,serif;font-weight:normal;letter-spacing:.14em;font-size:clamp(.72rem,2.8vw,.9rem)}
+.gt-info span{font-family:Ultra,Georgia,serif;font-weight:normal;text-transform:uppercase;font-size:clamp(.82rem,3.3vw,1.12rem);letter-spacing:.01em}
+.gt-foot,.m-foot{font-family:"Vast Shadow",Georgia,serif;font-weight:normal;letter-spacing:.22em}
+.gt-name b,.m-name{font-family:"Vast Shadow",Georgia,serif;font-weight:normal;letter-spacing:.18em}
+</style>
+</head>
+<body class="locked">
+
+<!-- CARTA DE ABERTURA: envelope realista; o aluno toca, ele vira, abre e o ticket sai de dentro -->
+<div id="intro">
+  <div class="eyebrow">You've got mail</div>
+  <h1>The Golden Ticket</h1>
+  <div class="stage" id="stage">
+    <div class="env-float">
+      <div class="env" id="env" role="button" tabindex="0" aria-label="Abrir a carta">
+        <div class="env-shadow"></div>
+        <div class="env-inner">
+          <!-- frente: endereço, selo e carimbo -->
+          <div class="face face-front">
+            <div class="return"><b>elev<i>é</i></b><span>ENGLISH SCHOOL</span></div>
+            <div class="stamp"><div class="stamp-in"><small>2027</small><b>Golden<br>Ticket</b><span>✦</span></div></div>
+            <svg class="postmark" viewBox="0 0 120 120" aria-hidden="true">
+              <defs><path id="pmArc" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+              <circle cx="60" cy="60" r="52" fill="none" stroke="#4a2c5a" stroke-width="2.4"/>
+              <circle cx="60" cy="60" r="34" fill="none" stroke="#4a2c5a" stroke-width="1.6"/>
+              <text font-family="Josefin Sans, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.5" fill="#4a2c5a"><textPath href="#pmArc">ELEVÉ · RENEWAL 2027 · ADMIT ONE ·</textPath></text>
+              <text x="60" y="57" text-anchor="middle" font-family="Josefin Sans, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#4a2c5a">2027</text>
+              <text x="60" y="73" text-anchor="middle" font-size="13" fill="#4a2c5a">✦</text>
+            </svg>
+            <div class="address">
+              <div class="for">for</div>
+              <div class="who" id="envName">Geisa</div>
+              <svg class="flourish" viewBox="0 0 240 18" aria-hidden="true"><path d="M4 10 C60 2,120 16,178 8 C205 4,224 6,236 10" fill="none" stroke="#a66e22" stroke-width="1.6" stroke-linecap="round"/><path d="M226 4 l10 6 -11 4 3-5z" fill="#a66e22"/></svg>
+              <div class="note">A special invitation inside</div>
+            </div>
+            <div class="care">handle with care — contains magic</div>
+          </div>
+          <!-- verso: aba lacrada, ticket dentro do bolso -->
+          <div class="face face-back">
+            <div class="lining"></div>
+            <div class="mini"><div class="mini-in"><div class="m-name" id="miniName">Geisa</div><div class="m-title">Golden Ticket</div><div class="m-foot">✦ ADMIT ONE ✦</div></div></div>
+            <div class="pocket"><i class="pl"></i><i class="pr"></i><i class="pb"></i></div>
+            <div class="back-note">✦ &nbsp;2027&nbsp; ✦</div>
+            <div class="flap"><div class="flap-side flap-front"></div><div class="flap-side flap-back"></div></div>
+            <div class="seal">
+              <svg viewBox="0 0 100 100" aria-hidden="true">
+                <defs>
+                  <radialGradient id="wx" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#e8455f"/><stop offset=".48" stop-color="#b3152f"/><stop offset="1" stop-color="#5e0a1c"/></radialGradient>
+                  <filter id="wax" x="-14%" y="-14%" width="128%" height="128%"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="3" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="10"/></filter>
+                  <filter id="lit" x="-15%" y="-15%" width="130%" height="130%">
+                    <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  .9 .5 .1 0 0" result="h"/>
+                    <feGaussianBlur in="h" stdDeviation="1.4" result="hb"/>
+                    <feSpecularLighting in="hb" surfaceScale="6" specularConstant="1" specularExponent="28" lighting-color="#ffd0d8" result="sp"><feDistantLight azimuth="235" elevation="48"/></feSpecularLighting>
+                    <feComposite in="sp" in2="SourceAlpha" operator="in" result="sp2"/>
+                    <feComposite in="SourceGraphic" in2="sp2" operator="arithmetic" k1="0" k2="1" k3=".55" k4="0"/>
+                  </filter>
+                </defs>
+                <g filter="url(#lit)">
+                  <g filter="url(#wax)"><circle cx="50" cy="50" r="43" fill="url(#wx)"/></g>
+                  <circle cx="50" cy="50" r="33.5" fill="none" stroke="#e0536b" stroke-width="3"/>
+                  <circle cx="50" cy="50" r="30" fill="#a8132c"/>
+                  <text x="50" y="65" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="42" fill="#e8455f">é</text>
+                  <text x="50" y="30" text-anchor="middle" font-size="10" fill="#e8455f">✦</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hint">✦ TOQUE NA CARTA PARA ABRIR ✦</div>
+  </div>
+</div>
+
+<header class="top"><span class="star">✦</span> Renewal Experience · 2027</header>
+<main class="wrap">
+<section class="hero">
+  <div class="eyebrow">You’ve received a special invitation</div>
+  <h1 style="font-size:clamp(1.9rem,7vw,3.4rem)">Your next chapter begins here</h1>
+  <div class="gtwrap">
+    <div class="gt" id="ticket">
+      <div class="gt-name"><span class="orn"></span><b id="tkNome">GEISA</b><span class="orn"></span></div>
+      <div class="gt-title">Golden Ticket</div>
+      <div class="gt-rule"></div>
+      <div class="gt-info">
+        <div><small>DATE</small><span id="tkDias"></span></div>
+        <div><small>TIME</small><span id="tkHoras"></span></div>
+        <div><small>PLACE</small><span id="tkLocal"></span></div>
+      </div>
+      <div class="gt-rule"></div>
+      <div class="gt-foot">THIS GOLDEN TICKET ENSURES ADMITTANCE</div>
+    </div>
+  </div>
+  <div class="goldline">✧ The adventure continues ✧</div>
+</section>
+<section class="intro" id="welcome">
+  <h2>Hello, <span id="studentName">Geisa</span>!</h2>
+  <p>Thank you for being part of this journey. Cada conversa, descoberta e conquista faz parte da sua história — e ainda temos muito para aprender juntos.</p>
+  <p class="goldline">Seu próximo capítulo começa agora.</p>
+  <button class="cta" onclick="sparkle();document.getElementById('journey').scrollIntoView({behavior:'smooth'})">CONTINUAR MINHA JORNADA ↓</button>
+</section>
+<section class="section" id="journey">
+  <h2>Your journey continues</h2>
+  <p class="lead">Two simple steps to renew your contract</p>
+  <div class="steps">
+    <article class="step" id="step1"><div class="num">1</div><div class="symbol">🍫</div><h3>Check Your Plan</h3><p>Confira seus dias e horários e confirme se continuam os mesmos ou sugira alterações.</p><button class="cta" id="planBtn">VER MEU PLANO ✦</button></article>
+    <article class="step" id="step2"><div class="num">2</div><div class="symbol">✉️</div><h3>Sign Your Contract</h3><p>Leia e assine seu novo contrato digital com tranquilidade.</p><a class="cta locked" id="contractLink" href="#" target="_blank" rel="noopener">ASSINAR CONTRATO ↗</a></article>
+    <article class="step" id="step3"><div class="num">3</div><div class="symbol">⭐</div><h3>Keep the Magic Alive</h3><p>Pronto! Nos vemos nas próximas aulas.</p></article>
+  </div>
+</section>
+<section class="gtwrap still" style="margin:50px auto 40px">
+  <div class="gtb">
+    <div class="gt-rule"></div>
+    <h2>Muito obrigada por este ano, <span id="bkNome">Geisa</span>!</h2>
+    <div class="gtb-text"><p>Antes de qualquer convite, vem o agradecimento. Obrigada por abrir a sua agenda, a sua curiosidade e a sua coragem de falar inglês, mesmo quando a palavra certa demorava a chegar.</p>
+    <p>Cada aula foi uma pequena viagem, e foi um privilégio fazer essa jornada ao seu lado. Olhe para trás e veja o quanto você já entende, fala e se expressa com confiança.</p>
+    <p>Em 2027, a fábrica de possibilidades continua aberta: novos desafios, novas conquistas e conversas que, no começo desta jornada, você ainda não imaginava ter. Reserve o seu lugar, confirme o seu plano e vamos juntos ainda mais longe.</p>
+    <p>Com carinho e admiração, até a próxima aula,</p></div>
+    <div class="sig">Your Teacher</div>
+    <div class="gt-rule end"></div>
+  </div>
+</section>
+</main>
+
+<!-- Modal do plano -->
+<div class="modal" id="planModal" role="dialog" aria-modal="true" aria-labelledby="planTitle"><div class="dialog">
+  <button class="close" onclick="closePlan()" aria-label="Fechar">×</button>
+  <div style="font-size:2.4rem">🍫</div>
+  <h2 id="planTitle">Check Your Plan</h2>
+  <p>Este é o seu plano atual. Está tudo certo para o próximo semestre?</p>
+  <div class="plan" id="planList"></div>
+  <button class="cta" id="keepBtn">TUDO CERTO, MANTER ASSIM</button>
+  <button class="cta alt" id="changeBtn">QUERO SUGERIR ALTERAÇÕES</button>
+  <div id="changeBox" class="hidden">
+    <textarea id="msg" placeholder="Ex.: preciso mudar a aula de quarta para quinta, no mesmo horário."></textarea>
+    <a class="cta" id="waBtn" target="_blank" rel="noopener">ENVIAR PELO WHATSAPP ↗</a>
+    <button class="cta alt hidden" id="afterWa">JÁ ENVIEI, IR PARA O CONTRATO →</button>
+  </div>
+</div></div>
+
+<script>
+/* ============================================================
+   PERSONALIZAÇÃO: edite SOMENTE este bloco para cada aluno
+   e cada aluno tem o seu próprio arquivo.
+   ============================================================ */
+const CONFIG = {
+  nome: "Geisa",
+  plano: [
+    ["Pacote", "42 aulas"],
+    ["Frequência", "3x por semana"],
+    ["Segunda", "19h"],
+    ["Quarta", "19h"],
+    ["Sexta (bônus)", "19h"],
+    ["Duração", "50 minutos por aula"],
+    ["Período", "1º semestre de 2027"]
+  ],
+  ticket: { dias: "Segundas, quartas e sextas", horas: "19h às 19h50", local: "Google Meet" },   // frente do ticket (50 min por aula)
+  contrato: "https://assina.ae/qopJNoujJ6r2DHzKo",   // link do contrato no Autentique
+  whatsapp: "https://wa.me/558899318889?s=t"   // seu link do WhatsApp
+};
+/* ============================================================ */
+
+const $ = id => document.getElementById(id);
+$("studentName").textContent = CONFIG.nome;
+$("miniName").textContent = CONFIG.nome;
+$("envName").textContent = CONFIG.nome;
+document.title = "The Golden Ticket — " + CONFIG.nome + " · Renewal 2027";
+$("tkNome").textContent = CONFIG.nome.toUpperCase();
+$("tkDias").textContent = CONFIG.ticket.dias;
+$("tkHoras").textContent = CONFIG.ticket.horas;
+$("tkLocal").textContent = CONFIG.ticket.local;
+$("bkNome").textContent = CONFIG.nome;
+$("planList").innerHTML = CONFIG.plano.map(p => '<div class="row"><span>'+p[0]+'</span><b>'+p[1]+'</b></div>').join("");
+$("contractLink").href = CONFIG.contrato;
+
+function sparkle(count=12){for(let i=0;i<count;i++){const s=document.createElement("span");s.className="spark";s.textContent=Math.random()>.5?"✦":"✧";s.style.left=(10+Math.random()*80)+"vw";s.style.top=(25+Math.random()*65)+"vh";s.style.fontSize=(12+Math.random()*22)+"px";document.body.appendChild(s);setTimeout(()=>s.remove(),1300)}}
+
+/* carta: vira o envelope, abre a aba e o ticket sai de dentro */
+function openEnvelope(){
+  const env=$("env"); if(env.classList.contains("flipped")) return;
+  const fast=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const t=fast?[60,140,320]:[1050,1900,3450];
+  env.classList.add("flipped"); $("stage").classList.add("opened"); sparkle(10);
+  setTimeout(()=>{env.classList.add("open");sparkle(12)},t[0]);
+  setTimeout(()=>{env.classList.add("ticket-out");$("stage").classList.add("ticket-out");sparkle(22)},t[1]);
+  setTimeout(()=>{$("intro").classList.add("gone");document.body.classList.remove("locked");sparkle(14);window.scrollTo(0,0)},t[2]);
+}
+$("env").addEventListener("click",openEnvelope);
+$("env").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openEnvelope()}});
+
+$("ticket").addEventListener("click",()=>sparkle(16));
+
+/* plano */
+function openPlan(){$("planModal").classList.add("show")}
+function closePlan(){$("planModal").classList.remove("show")}
+function planDone(){
+  closePlan(); sparkle(20);
+  $("step1").classList.add("done");
+  $("contractLink").classList.remove("locked");
+  $("planBtn").textContent="PLANO CONFIRMADO ✓";
+  $("step2").scrollIntoView({behavior:"smooth",block:"center"});
+}
+$("planBtn").addEventListener("click",openPlan);
+$("keepBtn").addEventListener("click",planDone);
+$("changeBtn").addEventListener("click",()=>{$("changeBox").classList.remove("hidden");$("changeBtn").classList.add("hidden");updWa()});
+function updWa(){
+  const t="Oi, professora! Sou "+CONFIG.nome+". Sobre a renovação de 2027, gostaria de sugerir esta alteração: "+$("msg").value;
+  $("waBtn").href=CONFIG.whatsapp+(CONFIG.whatsapp.indexOf("?")>-1?"&":"?")+"text="+encodeURIComponent(t);
+}
+$("msg").addEventListener("input",updWa);
+$("waBtn").addEventListener("click",()=>{setTimeout(()=>$("afterWa").classList.remove("hidden"),600)});
+$("afterWa").addEventListener("click",planDone);
+
+/* contrato: só libera depois do plano */
+$("contractLink").addEventListener("click",e=>{
+  if($("contractLink").classList.contains("locked")){e.preventDefault();openPlan()}
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closePlan()}});
+</script>
+</body></html>
