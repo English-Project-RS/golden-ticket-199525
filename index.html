@@ -271,6 +271,20 @@ body:before{display:none}
 .env.show-back .face-back{display:block;visibility:visible}
 .env.show-back .face-front{display:none}
 .postmark{mix-blend-mode:normal}
+
+/* ---- Envelope sem virada 3D: frente e verso em crossfade, sem vazamento ---- */
+.env-inner{transform:none!important;transform-style:flat}
+.face{backface-visibility:visible;-webkit-backface-visibility:visible;transition:opacity .55s ease}
+.face-front{opacity:1;visibility:visible}
+.face-back{display:block;opacity:0;visibility:hidden;transform:none;pointer-events:none}
+.env.flipped .face-front{opacity:0;visibility:hidden}
+.env.flipped .face-back,.env.show-back .face-back{display:block;opacity:1;visibility:visible}
+.env.show-back .face-front{display:block;opacity:0;visibility:hidden}
+.flap{transform-style:flat;transition:transform .8s ease,opacity .8s ease}
+.flap-back{display:none}
+.flap-front{visibility:visible}
+.env.open .flap{transform:translateY(-46%);opacity:0;z-index:1}
+.env.open .flap-front{visibility:visible}
 </style>
 </head>
 <body class="locked">
