@@ -255,6 +255,16 @@ body:before{display:none}
 /* ---- Pop-up: uma fonte só, padrão ---- */
 .dialog,.dialog h2,.dialog p,.dialog .plan .row,.dialog .plan .row b,.dialog textarea,.dialog .cta{font-family:Manrope,Arial,sans-serif}
 .dialog h2{font-weight:700}
+
+/* ---- Correção: frente e verso do envelope não se misturam ---- */
+.face-front{visibility:visible;transition:visibility 0s .52s}
+.face-back{visibility:hidden;transition:visibility 0s .52s}
+.env.flipped .face-front{visibility:hidden}
+.env.flipped .face-back{visibility:visible}
+.flap-front{visibility:visible;transition:visibility 0s .48s}
+.flap-back{visibility:hidden;transition:visibility 0s .48s}
+.env.open .flap-front{visibility:hidden}
+.env.open .flap-back{visibility:visible}
 </style>
 </head>
 <body class="locked">
